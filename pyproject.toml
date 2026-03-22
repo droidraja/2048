@@ -1,0 +1,18 @@
+[project]
+name = "2048"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "matplotlib>=3.9.4",
+    "mlx>=0.29.3",
+    "torch>=2.8.0",
+    "torchvision>=0.23.0",
+    "wandb>=0.21.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.31.0",
+]
